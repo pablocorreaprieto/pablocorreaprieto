@@ -5,7 +5,7 @@
 Enseignant primaire reconnu par la CDIP (3H–8H), remplaçant dans les écoles vaudoises. En parallèle, master en recherche en éducation à l’UNIR : éducation numérique et IA à l’école.
 
 **Recherche**  
-Soumis (novembre 2026) · Audit préenregistré de textes de lecture en français produits par de grands modèles de langage pour les degrés primaires suisses.  
+Manuscrit (novembre 2026, version révisée en préparation) · Audit préenregistré de textes de lecture en français produits par de grands modèles de langage pour les degrés primaires suisses.  
 En préparation · [*Les grands modèles de langage peuvent-ils écrire selon le plan d’études ?*](https://pablocorreaprieto.ch/recherche) Alignement, exigence cognitive et qualité d’items d’évaluation en mathématiques pour le PER · projet [OSF](https://osf.io/b653h/)
 
 **Publications**  
@@ -20,6 +20,6 @@ Dépôts Zenodo (2026) · [figures des articles, CC BY 4.0](https://doi.org/10.5
 
 ---
 
-**EN** · CDIP-recognised primary teacher (3H–8H) and substitute teacher in Vaud state schools; Master’s in education research at UNIR (digital education and AI in schools). Paper submitted in November 2026, paper in preparation: [*Can Large Language Models Write to the Curriculum?*](https://pablocorreaprieto.ch/en/research) · [articles](https://pablocorreaprieto.ch/en/articles) · [press](https://pablocorreaprieto.ch/en/press) · [Prof Romandie](https://profromandie.ch/en/) · [pablocorreaprieto.ch/en](https://pablocorreaprieto.ch/en/)
+**EN** · CDIP-recognised primary teacher (3H–8H) and substitute teacher in Vaud state schools; Master’s in education research at UNIR (digital education and AI in schools). Manuscript (November 2026, revised version in preparation) and paper in preparation: [*Can Large Language Models Write to the Curriculum?*](https://pablocorreaprieto.ch/en/research) · [articles](https://pablocorreaprieto.ch/en/articles) · [press](https://pablocorreaprieto.ch/en/press) · [Prof Romandie](https://profromandie.ch/en/) · [pablocorreaprieto.ch/en](https://pablocorreaprieto.ch/en/)
 
-**ES** · Maestro de primaria con reconocimiento CDIP (3H–8H) y docente sustituto en escuelas del cantón de Vaud; máster en Investigación en Educación (UNIR): educación digital e IA en la escuela. Artículo enviado en noviembre de 2026, artículo en preparación: [*¿Pueden los grandes modelos de lenguaje escribir conforme al currículo?*](https://pablocorreaprieto.ch/es/investigacion) · [artículos](https://pablocorreaprieto.ch/es/articulos) · [prensa](https://pablocorreaprieto.ch/es/prensa) · [Prof Romandie](https://profromandie.ch/es/) · [pablocorreaprieto.ch/es](https://pablocorreaprieto.ch/es/)
+**ES** · Maestro de primaria con reconocimiento CDIP (3H–8H) y docente sustituto en escuelas del cantón de Vaud; máster en Investigación en Educación (UNIR): educación digital e IA en la escuela. Manuscrito (noviembre de 2026, versión revisada en preparación) y artículo en preparación: [*¿Pueden los grandes modelos de lenguaje escribir conforme al currículo?*](https://pablocorreaprieto.ch/es/investigacion) · [artículos](https://pablocorreaprieto.ch/es/articulos) · [prensa](https://pablocorreaprieto.ch/es/prensa) · [Prof Romandie](https://profromandie.ch/es/) · [pablocorreaprieto.ch/es](https://pablocorreaprieto.ch/es/)
